@@ -1,0 +1,26 @@
+{
+ "G (stated grammar is true)": {
+  "replicates": 200,
+  "share_G_ranked_first": 1.0,
+  "share_G_beats_both_controls": 1.0,
+  "median_rank": 1.0
+ },
+ "permuted G'": {
+  "replicates": 200,
+  "share_G_ranked_first": 0.0,
+  "share_G_beats_both_controls": 0.0,
+  "median_rank": 777.0
+ },
+ "reversal on the wrong edge": {
+  "replicates": 200,
+  "share_G_ranked_first": 0.0,
+  "share_G_beats_both_controls": 0.0,
+  "median_rank": 9.0
+ },
+ "no skip, extra ordinary edge": {
+  "replicates": 200,
+  "share_G_ranked_first": 0.0,
+  "share_G_beats_both_controls": 0.0,
+  "median_rank": 6.0
+ }
+}

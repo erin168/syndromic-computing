@@ -1,0 +1,64 @@
+key,year,line,domain,state,valid,long,trans,interv,prox,conf,note,data,region
+calfee2014,2014,PHEN,acute care,derived,treat,N,none,N,N,high,double coded; ARDS latent classes; differential response to PEEP,trial cohorts,US
+famous2017,2017,PHEN,acute care,derived,treat,N,none,N,N,high,double coded; ARDS subphenotypes; differential response to fluid strategy,trial cohort,US
+seymour2019,2019,PHEN,acute care,derived,treat,N,none,N,N,high,double coded; four sepsis phenotypes; validated in cohorts and trials,"EHR, cohorts, trials",US
+sweeney2018,2018,PHEN,acute care,derived,outcome,N,none,N,N,high,double coded; three transcriptomic sepsis clusters across datasets,public transcriptomic datasets,multinational
+davenport2016,2016,PHEN,acute care,derived,outcome,N,none,N,N,high,double coded; sepsis response signatures; reassessed over ICU days,"prospective cohort, transcriptomics",UK
+delucchi2018,2018,TRAJ,acute care,derived,outcome,Y,compared,N,N,medium,double coded; stability of ARDS subphenotypes between day 0 and day 3,trial cohorts,US
+bhavani2019,2019,TRAJ,acute care,derived,outcome,Y,none,N,N,medium,double coded; sepsis temperature-trajectory subphenotypes,EHR,US
+komorowski2018,2018,CF,acute care,latent,none,Y,compared,Y,N,medium,"double coded; AI Clinician: 750 clustered states, empirical transitions, treatment policy",ICU databases,US
+bica2020,2020,CF,acute care,latent,none,Y,none,Y,N,medium,double coded; counterfactual recurrent network,"ICU database, simulation",US
+schulam2017,2017,CF,acute care,latent,none,Y,none,Y,N,medium,double coded; counterfactual Gaussian process,ICU database,US
+tomasev2019,2019,DEEP,acute care,named,none,Y,none,N,N,medium,double coded; continuous forecasting of entry into KDIGO stage 2-3,EHR,US
+rubanova2019,2019,DEEP,acute care,latent,none,Y,none,N,N,medium,double coded; latent ODE; continuous latent dynamics,ICU time series,US
+adiyeke2023,2023,MSM,acute care,named,none,Y,prespec,N,N,high,"double coded; multistate model over KDIGO stages, KRT, death, discharge",EHR,US
+kellum2017,2017,TRAJ,acute care,named,outcome,Y,descriptive,N,N,medium,"double coded; AKI recovery patterns: reversal, relapse, non-reversal",EHR,US
+hazard2020,2020,MSM,acute care,named,none,Y,prespec,N,N,high,"double coded; COVID-19 ICU multistate model (ventilation, discharge, death)",hospital registry,?
+nohria2003,2003,STAGE,acute care,named,outcome,N,none,N,N,high,double coded; heart-failure haemodynamic profiles,prospective cohort,US
+kdigo2012,2012,STAGE,acute care,named,none,N,none,N,N,medium,double coded; KDIGO AKI staging (ordered stages),guideline,international
+shah2015,2015,PHEN,chronic disease,derived,outcome,N,none,N,N,high,double coded; HFpEF phenomapping,prospective cohort,US
+ahmad2014,2014,PHEN,chronic disease,derived,treat,N,none,N,N,high,double coded; chronic heart-failure clusters,trial cohort,US
+ahlqvist2018,2018,PHEN,chronic disease,derived,outcome,N,none,N,N,high,double coded; five adult-onset diabetes subgroups,"registries, cohorts","Sweden, Finland"
+zaharia2019,2019,TRAJ,chronic disease,derived,outcome,Y,descriptive,N,N,medium,double coded; diabetes subgroups re-assessed at 5 years,prospective cohort,Germany
+haldar2008,2008,PHEN,chronic disease,derived,outcome,N,none,N,N,medium,double coded; asthma clusters; differential response to eosinophil-guided therapy,"cohorts, trial",UK
+lasko2013,2013,DEEP,chronic disease,latent,none,N,none,N,N,medium,double coded; unsupervised features of laboratory trajectories,EHR,US
+pivovarov2015,2015,PHEN,chronic disease,derived,outcome,N,none,N,N,medium,double coded; probabilistic phenotypes from heterogeneous EHR,EHR,US
+wang2020,2020,PHEN,chronic disease,latent,outcome,N,none,N,N,medium,double coded; latent disease clusters in EHR,EHR,US
+li2020mixehr,2020,PHEN,chronic disease,latent,none,N,none,N,N,medium,double coded; MixEHR multimodal topics with missingness,"EHR, ICU database","Canada, US"
+miotto2016,2016,DEEP,chronic disease,latent,none,N,none,N,N,high,double coded; Deep Patient representation,EHR,US
+pham2017,2017,DEEP,chronic disease,latent,none,Y,none,Y,N,medium,double coded; DeepCare; interventions modulate memory,EHR,Australia
+lim2018,2018,DEEP,chronic disease,latent,none,Y,none,N,N,medium,double coded; Disease-Atlas joint trajectory and event model,registry,UK
+luo2021,2021,MSM,chronic disease,derived,none,Y,compared,N,N,medium,double coded; Bayesian latent multistate model of EHR,EHR,Canada
+wangsontag2014,2014,MSM,chronic disease,derived,none,Y,learned,N,N,medium,double coded; COPD progression model with monotone stages,claims/EHR,US
+alaa2019,2019,MSM,chronic disease,derived,none,Y,learned,N,N,medium,"double coded; attentive state-space model, cystic fibrosis",registry,UK
+leevds2020,2020,TRAJ,chronic disease,latent,none,Y,descriptive,N,N,medium,double coded; temporal phenotyping by predictive clustering,"registry, cohort","UK, US"
+sharples2003,2003,MSM,chronic disease,named,none,Y,prespec,N,N,medium,"double coded; CAV grades after heart transplant, with angiographic error",transplant follow-up,UK
+jackson2003,2003,MSM,chronic disease,named,none,Y,prespec,N,N,medium,double coded; multistate models with classification error,screening and transplant follow-up,UK
+liu2015,2015,MSM,neurology,named,none,Y,prespec,N,N,medium,"double coded; continuous-time HMM, glaucoma and Alzheimer's disease",cohorts,US
+severson2021,2021,MSM,neurology,derived,outcome,Y,compared,N,N,high,double coded; Parkinson's states; medication as input,cohort,multinational
+fonteijn2012,2012,ORDER,neurology,derived,none,Y,learned,N,N,medium,"double coded; event-based model, familial AD and HD",imaging cohorts,UK
+young2014,2014,ORDER,neurology,derived,outcome,Y,learned,N,N,medium,double coded; event ordering in sporadic AD compared with hypothesized biomarker cascade,cohort,multinational
+jedynak2012,2012,ORDER,neurology,latent,outcome,Y,learned,N,N,medium,double coded; disease progression score,cohort,multinational
+young2018,2018,ORDER,neurology,derived,outcome,N,compared,N,N,high,double coded; SuStaIn subtypes and stages,cohorts,multinational
+vogel2021,2021,ORDER,neurology,derived,outcome,Y,compared,N,N,high,double coded; four tau trajectories,imaging cohorts,multinational
+eshaghi2021,2021,ORDER,neurology,derived,outcome,Y,compared,N,N,medium,double coded; MS MRI subtypes; differential treatment response,"trials, cohorts",multinational
+mcgorry2006,2006,STAGE,psychiatry,named,none,N,none,N,N,high,double coded; clinical staging framework,framework,Australia
+fusarpoli2012,2012,STAGE,psychiatry,named,none,Y,descriptive,N,N,medium,double coded; meta-analysed transition rates from high risk to psychosis,meta-analysis,international
+vandeleemput2014,2014,EWS,psychiatry,named,none,Y,descriptive,N,Y,high,double coded; critical slowing down before depression onset/termination,"cohorts, diaries","Netherlands, Belgium"
+wichers2016,2016,EWS,psychiatry,named,none,Y,descriptive,N,Y,medium,double coded; single-patient early warning for depression,single-patient diary,Netherlands
+chen2012,2012,EWS,molecular,named,none,N,none,N,Y,high,double coded; dynamical network biomarkers,molecular time series,"Japan, China"
+liur2012,2012,EWS,molecular,named,none,N,none,N,Y,high,double coded; critical transitions and leading networks,molecular time series,"China, Japan"
+liu2019ldnb,2019,EWS,molecular,named,none,Y,none,N,Y,medium,double coded; single-sample landscape DNB,public omics,China
+lu2019,2019,TCM,TCM,named,none,N,none,N,Y,medium,double coded; DNB tipping point between CHB patterns; order assumed,"patient groups, omics",China
+li2007,2007,TCM,TCM,named,none,N,none,N,N,medium,double coded; cold/hot ZHENG networks; herbs act on hubs,"patient groups, networks",China
+zhang2008,2008,TCM,TCM,derived,none,N,none,N,N,medium,double coded; latent tree models recover TCM syndrome variables,clinical survey,China
+yan2017,2017,TCM,TCM,named,none,N,none,N,N,medium,double coded; syndrome-element differentiation,clinical records,China
+zhang2020,2020,TCM,TCM,named,none,N,none,N,N,high,double coded; AI-assisted TCM diagnosis validated against experts,clinical records,China
+huang2022,2022,TCM,TCM,named,none,N,none,N,N,high,double coded; CNN classification of nine dysmenorrhoea patterns,"clinical records, literature",China
+lil2021,2021,TCM,TCM,named,none,Y,descriptive,N,N,high,double coded; COVID-19 convalescence: individual pattern transitions over 84 days,prospective cohort,China
+taguchi2020,2020,MSM,oncology,named,none,Y,prespec,N,N,high,"double coded; cervical lesions; adjacent transitions with regression, from natural history",clinical follow-up,Japan
+shmatko2025,2025,GEN,chronic disease,named,none,Y,learned,N,N,medium,double coded; Delphi-2M generative model of disease histories; external validation,"biobank, registries","UK, Denmark"
+kraljevic2024,2024,GEN,chronic disease,named,none,Y,learned,N,N,medium,double coded; Foresight generative patient timelines,EHR,"UK, US"
+renc2024,2024,GEN,acute care,named,none,Y,learned,N,N,medium,double coded; ETHOS zero-shot health trajectory prediction,ICU database,US
+yang2023,2023,GEN,chronic disease,named,none,Y,learned,N,N,medium,double coded; TransformEHR generative encoder-decoder,EHR,US
+cao2015,2015,TCM,TCM,named,outcome,Y,descriptive,N,N,medium,double coded; stroke prognosis from TCM symptoms and early changes; external hospital,hospital records,China

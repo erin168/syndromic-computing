@@ -1,0 +1,122 @@
+{
+ "coded": {
+  "coded_studies": 63,
+  "states_validated": 23,
+  "transitions_modelled": 22,
+  "both_validated_and_modelled": 7,
+  "prespecified_structure": 6,
+  "compared_alternatives": 7,
+  "tested_against_matched_alternatives": 0,
+  "treatment_in_dynamics": 4,
+  "treatment_in_dynamics_with_interpretable_states": 0,
+  "proximity_estimated": 6
+ },
+ "per_line": {
+  "CF": {
+   "n": 3,
+   "validated": 0,
+   "transitions": 1,
+   "both": 0
+  },
+  "DEEP": {
+   "n": 6,
+   "validated": 0,
+   "transitions": 0,
+   "both": 0
+  },
+  "EWS": {
+   "n": 5,
+   "validated": 0,
+   "transitions": 0,
+   "both": 0
+  },
+  "GEN": {
+   "n": 4,
+   "validated": 0,
+   "transitions": 4,
+   "both": 0
+  },
+  "MSM": {
+   "n": 10,
+   "validated": 1,
+   "transitions": 10,
+   "both": 1
+  },
+  "ORDER": {
+   "n": 6,
+   "validated": 5,
+   "transitions": 6,
+   "both": 5
+  },
+  "PHEN": {
+   "n": 12,
+   "validated": 11,
+   "transitions": 0,
+   "both": 0
+  },
+  "STAGE": {
+   "n": 4,
+   "validated": 1,
+   "transitions": 0,
+   "both": 0
+  },
+  "TCM": {
+   "n": 8,
+   "validated": 1,
+   "transitions": 0,
+   "both": 0
+  },
+  "TRAJ": {
+   "n": 5,
+   "validated": 4,
+   "transitions": 1,
+   "both": 1
+  }
+ },
+ "fig2a_cells": {
+  "none|treat": 4,
+  "none|outcome": 9,
+  "compared|outcome": 5,
+  "compared|none": 2,
+  "none|none": 20,
+  "prespec|none": 6,
+  "descriptive|outcome": 3,
+  "learned|none": 7,
+  "descriptive|none": 5,
+  "learned|outcome": 2
+ },
+ "literature": {
+  "records_listed": 237,
+  "records_verified": 215,
+  "verified_1996_2026": 211,
+  "verified_since_2021": 91,
+  "tcm_records": 56,
+  "tcm_since_2021": 32,
+  "preprint_share_since_2021_pct": 31,
+  "clinical_staging_records": 9,
+  "clinical_staging_since_2021": 1,
+  "tcm_pattern_change_over_time": 4
+ },
+ "matches_text": {
+  "coded_studies": true,
+  "states_validated": true,
+  "transitions_modelled": true,
+  "both_validated_and_modelled": true,
+  "prespecified_structure": true,
+  "compared_alternatives": true,
+  "tested_against_matched_alternatives": true,
+  "treatment_in_dynamics": true,
+  "treatment_in_dynamics_with_interpretable_states": true,
+  "proximity_estimated": true,
+  "records_listed": true,
+  "records_verified": true,
+  "verified_1996_2026": true,
+  "verified_since_2021": true,
+  "tcm_records": true,
+  "tcm_since_2021": true,
+  "preprint_share_since_2021_pct": true,
+  "clinical_staging_records": true,
+  "clinical_staging_since_2021": true,
+  "tcm_pattern_change_over_time": true
+ }
+}
